@@ -1,0 +1,10 @@
+{
+  "Product": "Extension",
+  "Channel": "main",
+  "Version": "1.2.0",
+  "Tag": "v1.2.0",
+  "Sha256": "71BACAFC1FA7EBED41FBC0B0AF4B5D0AA859AD42ECB6659F43CE152C80D32DFA",
+  "RequiredBridgeVersion": "1.2.0.0",
+  "Notes": "",
+  "Signature": "RENukQsPxLp1lAvw6//lV9Ze8GJYvcK71/hLyY6akZfEvZqW6kEhzzEAJCqZ6Ph9P9806gU0r92CcoGKQ98AkQ=="
+}
