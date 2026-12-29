@@ -1,0 +1,14 @@
+{
+  "Product": "Extension",
+  "Channel": "beta",
+  "Version": "1.2.1",
+  "Tag": "v1.2.1-beta",
+  "Sha256": "CC05C6C3C177380B5A1894514BED6BDBFD8D710805C21D16889FFCF81A5906F7",
+  "RequiredBridgeVersion": "1.2.1.0",
+  "Notes": "",
+  "Signature": "rsw4Lm5kkWx9VYeNICeB6ZuK4pkSE4yU2gYs0zeY5XiDsNjE78fCorRd7OuKJ9niv\u002BNFJa6wpbGWIWpiL3vzEg==",
+  "Revision": null,
+  "RevisionSignature": "",
+  "NotesBase64": "",
+  "NotesSignature": ""
+}
