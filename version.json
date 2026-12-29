@@ -1,10 +1,12 @@
 {
   "Product": "Extension",
   "Channel": "main",
-  "Version": "1.2.0",
-  "Tag": "v1.2.0",
-  "Sha256": "71BACAFC1FA7EBED41FBC0B0AF4B5D0AA859AD42ECB6659F43CE152C80D32DFA",
-  "RequiredBridgeVersion": "1.2.0.0",
+  "Version": "1.2.1",
+  "Tag": "v1.2.1",
+  "Sha256": "CC05C6C3C177380B5A1894514BED6BDBFD8D710805C21D16889FFCF81A5906F7",
+  "RequiredBridgeVersion": "1.2.1.0",
   "Notes": "",
-  "Signature": "RENukQsPxLp1lAvw6//lV9Ze8GJYvcK71/hLyY6akZfEvZqW6kEhzzEAJCqZ6Ph9P9806gU0r92CcoGKQ98AkQ=="
+  "Signature": "VsKHNZ1rZFE2Mb/nu\u002B7tlziYRScHr7\u002B9xXH8qvtb5JoQmEOPXyLbuqpTmM\u002BTPg7SSjMTPNNDmBy7Bw3GcLucHA==",
+  "Revision": null,
+  "RevisionSignature": ""
 }
